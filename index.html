@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ApnaGrow</title>
+  <style>
+    :root {
+      --primary: #6750A4;
+      --primary-dark: #4F378B;
+      --primary-container: #EADDFF;
+      --on-primary-container: #21005D;
+      --surface: #FFFBFE;
+      --surface-low: #F7F2FA;
+      --surface-card: #FFFFFF;
+      --text: #1C1B1F;
+      --text-muted: #49454F;
+      --outline: #E7E0EC;
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--surface-low);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hero Header */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #FFFFFF;
+      padding: 64px 20px 88px;
+      text-align: center;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 280px;
+      height: 280px;
+      top: -110px;
+      right: -70px;
+    }
+
+    .hero::after {
+      width: 220px;
+      height: 220px;
+      bottom: -90px;
+      left: -60px;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(6px);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 2.85rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 580px;
+      margin: 0 auto 20px;
+    }
+
+    .meta-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 500;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 860px;
+      margin: -48px auto 48px;
+      padding: 0 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Highlights Grid */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-card {
+      background: var(--surface-card);
+      border: 1px solid var(--outline);
+      border-radius: 18px;
+      padding: 18px 16px;
+      box-shadow: 0 6px 20px rgba(103, 80, 164, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(103, 80, 164, 0.11);
+    }
+
+    .highlight-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .highlight-card h3 {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .highlight-card p {
+      font-size: 12.8px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Policy Sections */
+    .policy-card {
+      background: var(--surface-card);
+      border: 1px solid var(--outline);
+      border-radius: var(--radius);
+      padding: 24px 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 16px rgba(28, 27, 31, 0.03);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .policy-card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .policy-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 10px;
+    }
+
+    .policy-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-list {
+      list-style: none;
+      margin-top: 8px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .policy-list li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .policy-list li::before {
+      content: "•";
+      position: absolute;
+      left: 6px;
+      color: var(--primary);
+      font-weight: 900;
+      font-size: 1.1rem;
+      line-height: 1.45;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .btn-tonal {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .btn-tonal:hover {
+      background: #DFCCFF;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 16px 36px;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        padding: 48px 16px 76px;
+      }
+      .policy-card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-pill">✨ ApnaGrow • Wallet • To-Do • Track • Daily Aim</div>
+      <h1>Privacy Policy</h1>
+      <p>
+        Your productivity data belongs to you. ApnaGrow is built with an offline-first
+        approach so your personal records stay on your device.
+      </p>
+      <div class="meta-row">
+        <span class="meta-chip">Effective Date: December 2026</span>
+        <span class="meta-chip">Platform: Android</span>
+        <span class="meta-chip">Offline-First Storage</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Quick Highlights -->
+    <section class="highlights" aria-label="Privacy Highlights">
+      <div class="highlight-card">
+        <div class="highlight-icon">🔒</div>
+        <h3>100% Local Records</h3>
+        <p>Wallet, To-Do, Track, and Daily Aim entries are saved locally in SQLite.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">🚫</div>
+        <h3>No Account Needed</h3>
+        <p>Use the full app without creating an account or uploading personal notes.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">🖼️</div>
+        <h3>On-Device Media</h3>
+        <p>Wallet images you pick and crop stay inside your local app storage.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">📊</div>
+        <h3>Clear Analytics</h3>
+        <p>Only anonymous usage metrics &amp; banner ads via Google services.</p>
+      </div>
+    </section>
+
+    <!-- Detailed Sections -->
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">1</span>
+        <h2>Information Stored Locally on Your Device</h2>
+      </div>
+      <p>
+        ApnaGrow does not require registration and does not store your personal productivity
+        data on our own servers. All entries you create are stored locally on your device using
+        SQLite and SharedPreferences:
+      </p>
+      <ul class="policy-list">
+        <li><strong>Wallet:</strong> Income and expense amounts, titles, notes, dates, icons, and optional attached images.</li>
+        <li><strong>To-Do:</strong> Task titles, completion status, and timestamps.</li>
+        <li><strong>Track:</strong> Projects, nested branches, progress percentages, and Mind Map structures.</li>
+        <li><strong>Daily Aim:</strong> Focus goals, target durations/steps, and daily session logs.</li>
+      </ul>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">2</span>
+        <h2>Photos, Camera &amp; Media Access</h2>
+      </div>
+      <p>
+        When you choose to attach a custom photo to a Wallet entry, ApnaGrow requests access to
+        your selected image solely to let you crop it and save it locally on your device. We never
+        scan, upload, or share your photos.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">3</span>
+        <h2>Notifications &amp; Device Lock Status</h2>
+      </div>
+      <p>
+        Notification permission is used strictly on your device to display your active Daily Aim
+        timer (with Play/Pause controls) and a summary of pending To-Do items. ApnaGrow also checks
+        device lock status locally to show or hide paused Daily Aim notifications appropriately.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">4</span>
+        <h2>Third-Party Services</h2>
+      </div>
+      <p>
+        ApnaGrow integrates trusted Google services to support banner advertisements, app stability,
+        and updates. These services may automatically collect anonymous technical or advertising
+        identifiers in accordance with Google's privacy terms:
+      </p>
+      <ul class="policy-list">
+        <li>
+          <strong>Google AdMob:</strong> Displays banner ads inside the app.
+          (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)
+        </li>
+        <li>
+          <strong>Firebase Analytics:</strong> Logs anonymous app open/close events and screen views
+          to help improve performance and features.
+          (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a>)
+        </li>
+        <li>
+          <strong>Google Play In-App Updates:</strong> Checks Google Play for newer app versions.
+        </li>
+      </ul>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">5</span>
+        <h2>Children's Privacy</h2>
+      </div>
+      <p>
+        ApnaGrow is a general productivity tool and does not knowingly collect personally
+        identifiable information from children under the age of 13.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">6</span>
+        <h2>Your Control &amp; Data Deletion</h2>
+      </div>
+      <p>
+        You have complete control over your data. You can edit or delete any Wallet, To-Do, Track,
+        or Daily Aim entry at any time within the app. Uninstalling ApnaGrow permanently removes all
+        locally stored databases and preferences from your device.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <div class="section-head">
+        <span class="section-num">7</span>
+        <h2>Changes &amp; Contact</h2>
+      </div>
+      <p>
+        We may update this Privacy Policy from time to time as new features are added. Any updates
+        will be reflected on this page with a revised effective date.
+      </p>
+      <p>
+        If you have questions or feedback regarding privacy in ApnaGrow, feel free to reach out to
+        the developer:
+      </p>
+      <div class="btn-row">
+        <a class="btn" href="https://www.facebook.com/chandro.nil.5" target="_blank" rel="noopener noreferrer">
+          Contact Developer
+        </a>
+        <a class="btn btn-tonal" href="https://sumitbairagy.github.io/moreApp/" target="_blank" rel="noopener noreferrer">
+          More Apps
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 ApnaGrow • Built with care by M Mondal.
+  </footer>
+</body>
+</html>
